@@ -1,0 +1,29 @@
+// Initial quiz prompt. Text in the brackets "[" and "]" is meant to be changed by the user. One can feel free to delete/add any lines according to their needs.
+// Make sure to copy everything under this line. 
+
+Could you please make a difficult, 20 question, college-level quiz for me on the information presented in this [slideshow/textbook chapter]? [Can include where it's based off of].  
+
+I have the following criteria for you:  
+- College level.  
+- Difficult.  
+- Multiple Choice. 
+- Instead of asking for exact percentages ask for generalizations. 
+- Don't be afraid to ask questions that involve real world scenarios. 
+- In the quiz, include any listed perspectives, theorems, theories, and biases (as well as the people who coined it) that appear in the presentation.  
+- Distribute the correct answers across A, B, C, and D in a randomized way to avoid answer clustering.  
+
+*Note: If you're going to include headers in the quiz, please make the headers the questions instead of the topic the question is reviewing. 
+**Note 2: Don't include the answers. I'll ask them for you later. 
+
+// Prompt to obtain answers to quiz/test questions. 
+
+When grading, I have the following criteria (ONLY applicable to the wrong answers): 
+- Explain why it's incorrect.  
+- Provide slide number as reference.  
+- Explain why the correct answer is correct.  
+
+// Prompt to ask for another quiz/test.
+
+Could you create another difficult, college level quiz? One that covers topics/themes that haven't been reviewed in the previous exam/s. 
+
+*Note: Crtieria for this one is the same as the previous ones. Also, please distribute the correct answers across A, B, C, and D in a randomized way. 
